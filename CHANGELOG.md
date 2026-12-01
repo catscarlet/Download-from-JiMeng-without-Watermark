@@ -2,6 +2,12 @@
 
 (from new to old)
 
+## 0.2.2
+
+**字节&即梦再次封杀通过直接下载预览视频的方式获取无水印图片和无水印视频的方法。** 阅读 README.md 的 **重要变更提示** 章节了解更多。
+
+- Change prefix from '即梦无水印-' to '即梦-'
+
 ## 0.2.1
 
 - **Support JiMeng's new webpages.**
