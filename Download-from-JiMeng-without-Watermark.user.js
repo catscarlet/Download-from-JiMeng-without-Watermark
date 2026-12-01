@@ -262,9 +262,9 @@ function getVideoFileName(promptNode) {
 
     if (promptNode && promptNode.textContent != '无提示词') {
         let promptText = safePromptText(promptNode.textContent, 59);
-        fileName = '即梦无水印-' + workspace + promptText;
+        fileName = '即梦-' + workspace + promptText;
     } else {
-        fileName = '即梦无水印-' + workspace + '无提示词-' + getYmdHMS();
+        fileName = '即梦-' + workspace + '无提示词-' + getYmdHMS();
     }
 
     return fileName;
@@ -276,9 +276,9 @@ function getImageFileName(promptNode) {
 
     if (promptNode && promptNode.textContent != '无提示词') {
         let promptText = safePromptText(promptNode.textContent, 45);
-        fileName = '即梦无水印-' + workspace + promptText + '-' + getYmdHMS();;
+        fileName = '即梦-' + workspace + promptText + '-' + getYmdHMS();;
     } else {
-        fileName = '即梦无水印-' + workspace + '无提示词-' + getYmdHMS();
+        fileName = '即梦-' + workspace + '无提示词-' + getYmdHMS();
     }
 
     return fileName;
